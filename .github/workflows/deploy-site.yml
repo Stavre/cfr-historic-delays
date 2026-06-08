@@ -10,5 +10,5 @@ jobs:
         uses: xRealNeon/VuePagesAction@1.0.1
         with:
           username: 'Stavre'
-          reponame: 'cfr-historic-name'
+          reponame: 'cfr-historic-delays'
           token: ${{ secrets.GITHUB_TOKEN }} # Leave this line unchanged
