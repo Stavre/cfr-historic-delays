@@ -2,6 +2,8 @@ name: Build Vue
 on:
   workflow_dispatch:
   push:
+permissions:
+  contents: write
 jobs:
   build_vue:
     runs-on: ubuntu-latest
