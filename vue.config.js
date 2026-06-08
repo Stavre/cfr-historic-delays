@@ -4,4 +4,7 @@ module.exports = defineConfig({
   devServer: {
     port: 8081,
   },
+  publicPath: process.env.NODE_ENV === 'production'
+      ? '/cfr-historic-delays/'
+      : '/',
 })
